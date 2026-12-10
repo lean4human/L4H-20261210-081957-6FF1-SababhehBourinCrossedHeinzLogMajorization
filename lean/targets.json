@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-081957-6FF1-SababhehBourinCrossedHeinzLogMajorization",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix an integer $n\\ge 2$ and define the crossed-Heinz sum by\n\n$$C_t(A,B)=A^t B^{1-t}+B^t A^{1-t}.$$\n\nLet $s_1(X)\\ge\\cdots\\ge s_n(X)\\ge 0$ be the singular values of $X$, counted with multiplicity. Question 2.5 asks for the set $J_n$ of parameters $t\\in(0,1)$ for which $s(C_t(A,B))\\prec_{w\\log}s(A+B)$ for every pair of complex positive semidefinite $n\\times n$ matrices $A,B$. This weak log-majorization means that every integer $k$ in the indicated range satisfies\n\n$$\\prod_{j=1}^{k}s_j(C_t(A,B))\\le \\prod_{j=1}^{k}s_j(A+B)\\qquad (1\\le k\\le n).$$\n\nProve that $J_2=(0,1)$ and $J_n=\\{1/2\\}$ for every $n\\ge 3$.",
+          "title": "Crossed-Heinz weak log-majorization (Sababheh–Bourin, Question 2.5)",
+          "value": "The classification determines when every product of leading singular values obeys the comparison, including the absolute determinant at the final index."
+        },
+        "zh": {
+          "statement": "固定整数 $n\\ge 2$，定义交叉 Heinz 和\n\n$$C_t(A,B)=A^t B^{1-t}+B^t A^{1-t}.$$\n\n设 $s_1(X)\\ge\\cdots\\ge s_n(X)\\ge 0$ 为 $X$ 按重数计算的奇异值。第 2.5 问要求确定参数集合 $J_n$，即所有满足下述性质的 $t\\in(0,1)$。对任意 $n\\times n$ 复半正定矩阵 $A,B$，均有 $s(C_t(A,B))\\prec_{w\\log}s(A+B)$。该弱对数主序关系要求对所示范围内的每个整数 $k$ 都有\n\n$$\\prod_{j=1}^{k}s_j(C_t(A,B))\\le \\prod_{j=1}^{k}s_j(A+B)\\qquad (1\\le k\\le n).$$\n\n证明 $J_2=(0,1)$，且对每个 $n\\ge 3$ 都有 $J_n=\\{1/2\\}$。",
+          "title": "交叉 Heinz 和的弱对数主序（Sababheh–Bourin 第 2.5 问）",
+          "value": "该分类确定降序奇异值的各个前缀乘积何时都满足比较，其中全长乘积等于行列式的绝对值。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Mohammad Sababheh",
+          "Jean-Christophe Bourin"
+        ],
+        "locator": "§2, Question 2.5, p. 3. The crossed-Heinz sum and the positive semidefinite cone are defined in §1, p. 1. The singular values and the weak log-majorization relation are defined in §2, pp. 2–3.",
+        "path": "README.md",
+        "prior_credit": "Sababheh and Bourin pose the classification in Question 2.5. Their Proposition 2.2 gives the midpoint case in every dimension, and their Theorem 3.6 gives the largest singular value bound in dimension two. The cited TrureTuring declaration proves the full classification.",
+        "revision": "cbe4d32313cd147e37cc2581036ebb44bb40ef8a",
+        "sha256": "459eb4d15253f6575182c2cb5038bf281a49a1b9fcfbcff8c9453a9e21cc9950"
+      },
+      "state": "preparing",
+      "target_digest": "0d4c92aeaa54bc2fb14c801e0c959a27510079426581ba082cf9fbf7acd94f4d"
+    }
+  }
 }
