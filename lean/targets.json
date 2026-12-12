@@ -24,6 +24,30 @@
           "value": "该分类确定降序奇异值的各个前缀乘积何时都满足比较，其中全长乘积等于行列式的绝对值。"
         }
       },
+      "review": {
+        "boundary_cases": "The dimension lower bound includes dimension two and the strict parameter bounds exclude both endpoints. Singular matrices, zero eigenvalues and the full prefix are all included.",
+        "correspondence": {
+          "conclusion": "Every parameter in the open unit interval works in dimension two. In every larger dimension, a parameter in that interval works if and only if it is the midpoint.",
+          "correspondence": "The parameter set equality is formalized by a membership equivalence. The predicate quantifies over both input matrices and compares matching prefix products with the crossed sum on the left.",
+          "definitions": "Section One defines the complex positive semidefinite cone and the crossed spectral sum. Section Two orders singular values with multiplicity and compares all nonempty prefix products.",
+          "hypotheses": "Each dimension is at least two and each real parameter is strictly between zero and one. Both matrices are arbitrary positive semidefinite complex matrices of that dimension.",
+          "reviewer": "site-review-REaau2ezt0Kic3rQ4LeVhLIAMubyoBWUzh6b9MuvZf4",
+          "scope": "The frozen classification answers Question Two point Five for the crossed sum. Question Two point Four, the two ordinary Heinz variants, and the earlier unitarily invariant norm question have separate objectives.",
+          "source_statement": "Sababheh and Bourin ask in Question Two point Five on page three for the parameters in the open unit interval that give crossed Heinz weak log-majorization uniformly at each fixed dimension."
+        },
+        "dependencies": "The target uses Mathlib for matrix order, real spectral powers, ordered Hermitian eigenvalues and finite products. The proof uses the pinned classification and its singular value identities.",
+        "domains": "Finite square matrices are indexed by the dimension, with complex entries and positive semidefinite inputs. The exponent and the compared prefix products are real.",
+        "evidence": {
+          "audit_sha256": "9b58480059f0f7585de2c796e033af41a8ff0fd7cf0b20bf22b2b4f574e37fa0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bb841f4eafc0129dbe400716674082bd5f6561087d492ea9d7469ed9b91b0216"
+        },
+        "nonvacuity": "The open interval contains the midpoint and one quarter. The identity and zero matrices supply eligible inputs in every allowed dimension. Both the single and full length prefixes occur.",
+        "preparer": "site-publication-cbe4d32313cd147e37cc2581036ebb44bb40ef8a",
+        "reviewer": "site-review-REaau2ezt0Kic3rQ4LeVhLIAMubyoBWUzh6b9MuvZf4",
+        "source_sha256": "459eb4d15253f6575182c2cb5038bf281a49a1b9fcfbcff8c9453a9e21cc9950",
+        "target_digest": "0d4c92aeaa54bc2fb14c801e0c959a27510079426581ba082cf9fbf7acd94f4d"
+      },
       "source": {
         "authors": [
           "Mohammad Sababheh",
@@ -35,7 +59,7 @@
         "revision": "cbe4d32313cd147e37cc2581036ebb44bb40ef8a",
         "sha256": "459eb4d15253f6575182c2cb5038bf281a49a1b9fcfbcff8c9453a9e21cc9950"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "0d4c92aeaa54bc2fb14c801e0c959a27510079426581ba082cf9fbf7acd94f4d"
     }
   }

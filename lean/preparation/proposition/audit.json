@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The endpoints zero and one are outside the parameter interval and dimension two is included. Any zero eigenvalue occurring in a positive spectral power contributes zero.",
+      "clause": "matrix-and-parameter-domain",
+      "conclusion": "The predicate compares the two matrices built from every eligible pair. The outer classification statement makes the dimension and parameter constraints explicit.",
+      "definitions": "The complex matrix type is square with both index sets equal to the finite type of size n. Positive semidefiniteness supplies Hermitian symmetry and nonnegative spectrum.",
+      "dependencies": "The matrix type, positive semidefiniteness and real continuous functional calculus are provided by Mathlib. The local definition uses the same domain in both factors.",
+      "hypotheses": "The two strict parameter bounds make both exponents positive. Positive semidefiniteness is imposed independently on the two inputs and permits singular inputs.",
+      "nonvacuity": "The zero matrices and the identity matrices give eligible inputs in each admitted dimension. The midpoint and one quarter both lie in the parameter interval.",
+      "quantifiers": "The dimension ranges over natural numbers at least two. For each dimension and each real parameter in the open unit interval, the predicate quantifies over both matrices universally.",
+      "scope_and_credit": "Section One fixes the complex positive semidefinite cone and the open interval. Sababheh and Bourin reuse these hypotheses in Question Two point Five.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both factors remain defined when either matrix has zero eigenvalues. At the midpoint the two products are the two orders of multiplying the positive square roots.",
+      "clause": "crossed-spectral-sum",
+      "conclusion": "Ordinary ordered matrix multiplication and matrix addition give the crossed sum on the left of the comparison. Neither product requires the inputs to commute.",
+      "definitions": "The first summand multiplies the power of the first input by the complementary power of the second. The second summand starts with the power of the second input.",
+      "dependencies": "Mathlib supplies continuous functional calculus for each real power. The pinned upstream crossed sum has the identical factor order and power expression.",
+      "hypotheses": "Both exponent values are strictly positive on the source interval. Real spectral power on the positive semidefinite cone gives a meaning to every factor.",
+      "nonvacuity": "For the pair of identity matrices each summand is the identity, so the formula gives a concrete nonzero output in every dimension under review.",
+      "quantifiers": "The crossed sum is defined for each common finite dimension and real parameter and is evaluated in the target on every positive semidefinite pair in the stated interval.",
+      "scope_and_credit": "The source definition is in Section One on page one. The sentence following Question Two point Five also proposes the ordinary Heinz mean as a separate variant.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Repeated eigenvalues retain their multiplicities. Singular inputs give trailing zero singular values, and the full product includes those zero factors.",
+      "clause": "ordered-singular-values",
+      "conclusion": "Zero-based indices in the ordered eigenvalue list correspond in order to the one-based singular values in the paper. The product contains exactly the specified number of factors.",
+      "definitions": "The prefix factors are square roots of the decreasing eigenvalues of the left Gram matrix. The left and right Gram matrices have the same spectrum with multiplicity for square matrices.",
+      "dependencies": "Mathlib supplies the ordered Hermitian eigenvalue list and real square root. The pinned singular value lemmas identify that list of square roots with sorted singular values.",
+      "hypotheses": "The Gram matrix of any complex input is positive semidefinite, even when the input is the crossed sum and need not be Hermitian.",
+      "nonvacuity": "An identity matrix has a full list of singular values equal to one. A zero matrix has a full list of zero values, so the same definition covers both ranks.",
+      "quantifiers": "For each comparison matrix the list has one singular value per dimension with multiplicity. Each prefix index in Lean ranges over the first k entries of this list.",
+      "scope_and_credit": "Section Two on page two sets out the decreasing singular values. The Gram convention in the target yields the same values as the absolute value operator in the paper.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first prefix is the largest singular value and the final prefix is the absolute determinant. The empty prefix is excluded and zero factors need no logarithms.",
+      "clause": "weak-log-majorization",
+      "conclusion": "The left prefix product must be at most the matching right prefix product for each allowed length. The full length also uses this weak inequality.",
+      "definitions": "Weak log-majorization compares products of the largest entries. Both lists are decreasing singular values, with the crossed sum on the left and the matrix sum on the right.",
+      "dependencies": "The definition uses finite products of real nonnegative factors and the local spectral definitions. The Proposition Two point Two formulation validates the intended midpoint specialization.",
+      "hypotheses": "Both inputs must be complex positive semidefinite matrices of the same order. The prefix length is positive and its upper bound provides the index for both lists.",
+      "nonvacuity": "The prefix interval always contains the first and final indices because the dimension is at least two. The pair of identity inputs satisfies every comparison with equality.",
+      "quantifiers": "For a fixed dimension and parameter the relation must hold for every eligible pair and every integer prefix length from one through the dimension inclusive.",
+      "scope_and_credit": "Section Two on page three defines precisely these products. The crossed shifted singular value problem in Question Two point Four compares individual entries at distinct indices.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Dimension two is the smallest case. Dimension three starts the higher dimensional case, and the interval endpoints are excluded in both cases.",
+      "clause": "complete-classification",
+      "conclusion": "The forward implication confines an admissible parameter to the midpoint when the dimension exceeds two. The reverse implication admits every parameter in dimension two and the midpoint in every dimension.",
+      "definitions": "The parameter set consists of exactly those parameters for which the universal weak log-majorization predicate holds. The target spells out membership in this set.",
+      "dependencies": "The frozen proposition uses the local universal comparison. The pinned Trureturing classification has the same equivalence and parameters.",
+      "hypotheses": "The classification keeps the full positive semidefinite domain for the two inputs and all nonempty prefixes, together with the open parameter interval.",
+      "nonvacuity": "Dimension two with parameter one quarter exhibits the unrestricted branch. Dimension three with the midpoint exhibits the higher dimensional affirmative branch. Dimension three with one quarter lies in the excluded parameter range.",
+      "quantifiers": "The classification is universal in dimensions at least two and in real parameters strictly between the endpoints. Inside that domain it is an equivalence at each dimension and parameter.",
+      "scope_and_credit": "Question Two point Five asks for the complete parameter set. Proposition Two point Two addresses the midpoint, and Theorem Three point Six gives the first prefix in dimension two. Trureturing supplies the full answer.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bb841f4eafc0129dbe400716674082bd5f6561087d492ea9d7469ed9b91b0216",
+  "repository": "lean4human/L4H-20261210-081957-6FF1-SababhehBourinCrossedHeinzLogMajorization",
+  "reviewer_operation": "site-review-REaau2ezt0Kic3rQ4LeVhLIAMubyoBWUzh6b9MuvZf4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Question Two point Five asks for the full set of parameters in each dimension. The five anchored clauses account for the matrix and parameter domains, the crossed spectral powers, the decreasing singular values, the complete family of prefix inequalities, and both directions of the resulting classification. The adjacent questions use different comparands or compare different singular value indices.",
+  "source_digest": "459eb4d15253f6575182c2cb5038bf281a49a1b9fcfbcff8c9453a9e21cc9950",
+  "target_id": "proposition"
+}
